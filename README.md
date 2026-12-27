@@ -1,6 +1,6 @@
 # `hssi-core` — Minimum Viable Engine for the Humanity Survival Score Index (HSSI v1.7)
 
-[![Whitepaper DOI](https://shields.io)](https://doi.org/10.5281/zenodo.24686412)
+[![Whitepaper DOI](https://shields.io)](https://doi.org/10.5281/zenodo.24686411)
 
 **`hssi-core`** is the open-source, treaty-independent reference implementation of the **Humanity Survival Score Index (HSSI v1.7)**—designed so open-source builders, compute providers, AI safety auditors, and liability insurers can deploy verifiable human-protective guardrails **within 90 days** without waiting for slow diplomatic treaties or centralized global authorities.
 
