@@ -23,4 +23,4 @@ make stress        # Run Student-t copula tail-stress comparison table
 
 ## Full Technical Whitepaper & Companion Lightpaper
 Read the complete **HSSI v1.7 Whitepaper & v1.7 Lite Field Guide** by Jerrid Levi on Zenodo:
-**https://doi.org/10.5281/zenodo.24686412**
+**https://doi.org/10.5281/zenodo.24686411**
