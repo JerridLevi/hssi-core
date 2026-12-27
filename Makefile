@@ -3,6 +3,7 @@
 test:
 	python tests/test_core.py
 	python tests/test_stress.py
+	python tests/test_lease_gate.py
 
 demo:
 	python examples/run_oracle.py --demo nordic --underwriter
