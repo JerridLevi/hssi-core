@@ -1,0 +1,13 @@
+{
+  "R": 78.0,
+  "A_cognitive": 85.0,
+  "A_exit_dissent": 82.0,
+  "C": 80.0,
+  "F": 84.0,
+  "physical_hazard_verified": false,
+  "human_override_attested": true,
+  "slope_R": 0.5,
+  "slope_A": 0.2,
+  "slope_C": 0.0,
+  "slope_F": 0.3
+}
