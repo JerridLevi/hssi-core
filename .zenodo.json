@@ -1,0 +1,32 @@
+json
+{
+  "title": "hssi-core: Minimum Viable Engine for the Humanity Survival Score Index (HSSI)",
+  "upload_type": "software",
+  "description": "Open-source, treaty-independent reference implementation of the Humanity Survival Score Index (HSSI)—featuring weighted geometric pillar aggregation, the globally C1 dual-branch smoothstep coercion circuit breaker, four-channel diagnostic tuple evaluation, 5-minute expiring safety-evidence capability leases, underwriter and capital pricing gates, and Phase-2 Student-t copula tail-stress testing. Paired with the full HSSI Technical Whitepaper & Companion Lightpaper (DOI: 10.5281/zenodo.24686411).",
+  "creators": [
+    {
+      "name": "Levi, Jerrid",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AI safety",
+    "AGI alignment",
+    "existential risk",
+    "Humanity Survival Score Index",
+    "HSSI",
+    "capability lease",
+    "AI governance",
+    "compute underwriting",
+    "tail-stress testing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24686411",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    }
+  ]
+}
