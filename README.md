@@ -1,6 +1,9 @@
 # hssi-core — Minimum Viable Engine for the Humanity Survival Score Index (HSSI v1.7.2)
 
-[DOI: 10.5281/zenodo.24686411](https://doi.org/10.5281/zenodo.24686411)
+**[Concept DOI: 10.5281/zenodo.24686411](https://doi.org/10.5281/zenodo.24686411)** • **[License: MIT](LICENSE)** • **Python 3.10+** • **[Launch 1-Click Cloud Demo (GitHub Codespaces)](https://codespaces.new/JerridLevi/hssi-core)**
+
+> **Stop Rogue AI Agents at Machine Speed — No Slow Treaties Required.**  
+> *No fresh 5-minute safety lease → no privileged agent action, API call, payment, or compute allocation.*
 
 `hssi-core` is the open-source, treaty-independent reference implementation of the **Humanity Survival Score Index (HSSI v1.7.2)**—designed so open-source builders, compute providers, AI safety auditors, and liability insurers can deploy verifiable human-protective guardrails within 90 days without waiting for slow diplomatic treaties or centralized global authorities.
 
