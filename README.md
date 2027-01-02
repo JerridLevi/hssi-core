@@ -1,6 +1,6 @@
 # hssi-core — Minimum Viable Engine for the Humanity Survival Score Index (HSSI v1.7.2)
 
-**[Concept DOI: 10.5281/zenodo.24686411](https://doi.org/10.5281/zenodo.24686411)** • **[License: MIT](LICENSE)** • **Python 3.10+** • **[Launch 1-Click Cloud Demo (GitHub Codespaces)](https://codespaces.new/JerridLevi/hssi-core)**
+**[Concept DOI: 10.5281/zenodo.24686411](https://doi.org/10.5281/zenodo.24686411)** • **[License: MIT](LICENSE)** • **Python 3.10+** • **[Launch 1-Click Cloud Demo (GitHub Codespaces)](https://codespaces.new/JerridLevi/hssi-core)** • **[1-Page Executive Brief](docs/EXECUTIVE_BRIEF.md)**
 
 > **Stop Rogue AI Agents at Machine Speed — No Slow Treaties Required.**  
 > *No fresh 5-minute safety lease → no privileged agent action, API call, payment, or compute allocation.*
@@ -22,6 +22,7 @@
 pip install -e ".[dev]"
 make test          # Run unit tests
 make demo          # Run Oracle + Underwriter gate demo
+make agent-demo    # Run MCP-style autonomous agent lease demo
 make coercion      # Verify Tier 3B / A_min < 50 voids coverage
 make stress        # Run Student-t copula tail-stress comparison table
 ```
