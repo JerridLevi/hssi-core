@@ -1,4 +1,4 @@
-.PHONY: test demo underwriter publish stress clean
+.PHONY: test demo agent-demo coercion underwriter publish stress clean
 
 test:
 	python tests/test_core.py
@@ -7,6 +7,9 @@ test:
 
 demo:
 	python examples/run_oracle.py --demo nordic --underwriter
+
+agent-demo:
+	python examples/agent_lease_demo.py
 
 coercion:
 	python examples/run_oracle.py --demo coercion --underwriter
